@@ -2,7 +2,7 @@
  * Configuração rápida: substitua pelo número da IMPÉRIUM com DDI e DDD,
  * somente dígitos. Ex.: 5516999999999
  */
-const WHATSAPP_NUMBER = "55SEUNUMERO";
+const WHATSAPP_NUMBER = "5516992038802";
 const WHATSAPP_MESSAGE = "Olá! Quero conhecer o IMPÉRIUM CLUB VIP";
 
 const whatsappCta = document.getElementById("whatsappCta");
